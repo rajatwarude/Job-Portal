@@ -1,0 +1,16 @@
+# Build outputs
+JobPortal/build/
+JobPortal/dist/
+
+# IDE private settings
+JobPortal/nbproject/private/
+
+# Runtime upload folders (if created during app usage)
+JobPortal/web/profilepics/
+JobPortal/web/resumes/
+JobPortal/web/resumes-builder/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
